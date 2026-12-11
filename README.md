@@ -31,6 +31,6 @@ Architecture Overview
 
 Key Infrastructure Highlights
 
-Single Public Entry Point: Only the proxy (nginx:alpine) container binds to host port 8080. Both app (:5000) and redis (:6379) remain completely isolated inside Docker's private bridge network.
+Single Public Entry Point: Only the proxy (nginx:alpine) container binds to host port 8080. Both app (:5000) and redis (6379) remain completely isolated inside Docker's private bridge network.
 
 Header Forwarding: Nginx forwards Host $http_host and X-Real-IP $remote_addr so Flask generates accurate shortened links with the public port intact.
